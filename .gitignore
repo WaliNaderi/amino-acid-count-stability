@@ -5,4 +5,5 @@ data/raw_pdfs/
 .venv/
 download_log.csv
 human_audit_sheet.csv
+audit_summary.txt
 

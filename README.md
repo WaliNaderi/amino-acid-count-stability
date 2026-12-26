@@ -68,14 +68,32 @@ Equivalent single step:
 
     python verify_revision.py
 
-### 4. Create a human-audit sample (optional)
-Generate a stratified sample of readings for independent human verification:
+### 4. Create a human-audit sheet (all 106 records)
+Generate a full-coverage audit sheet for independent human verification of every
+drug label:
 
-    python audit_sample.py [--seed 42] [--size 25]
+    python audit_sample.py [--seed 42] [--size 106]
 
-This writes `human_audit_sheet.csv` with columns for the AI reading and blank
-columns for the human-verified reading, correctness flag, and notes. Fill in
-the blank columns manually to document independent human adjudication.
+This writes `human_audit_sheet.csv` with all 106 records from `data_manifest.csv`,
+including `source_url` so blocked Australian PDFs can be opened directly in a
+Windows browser. Columns for `ai_reading`, `ai_integer` are pre-filled from the
+second AI reading; fill in `human_verified_reading`, `is_correct`, and `notes`
+manually to document independent human adjudication.
+
+Use `--size <n>` for a smaller stratified sample (e.g., `--size 25`).
+
+### 5. Evaluate the completed human audit (automated statistics)
+Once `human_audit_sheet.csv` is filled in, run:
+
+    python evaluate_audit.py
+
+This writes `audit_summary.txt` with publication-ready metrics:
+  - Overall accuracy (%) with 95% Wilson score confidence interval
+  - Precision, recall, and F1 (NUMBER = positive; ABSTAIN/UNRESOLVED = negative)
+  - True/false positive/negative counts
+  - Per-site (CA / AU) accuracy breakdown
+
+Confidence intervals use the Wilson score method via `scipy.stats.proportion_confint`.
 
 ## Dataset status
 - `data_manifest.csv`: 106 drug records (63 CA, 43 AU). 105 rows have a public
