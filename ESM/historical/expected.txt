@@ -1,0 +1,45 @@
+CA method, N, correct, numeric TP, proposed, targets, F1, changed, wins, losses, p
+NoML 63 57 41 46 42 0.93182 0 0 0 1
+Hybrid 63 57 41 46 42 0.93182 0 0 0 1
+V3 63 55 40 46 42 0.90909 2 2 0 0.5
+SVM 63 52 37 43 42 0.87059 10 7 2 0.17969
+LR 63 52 36 42 42 0.85714 10 7 2 0.17969
+NoVeto 63 56 41 47 42 0.92135 1 1 0 1
+NoBoost 63 57 41 46 42 0.93182 0 0 0 1
+NoGap 63 57 41 46 42 0.93182 0 0 0 1
+Sole 63 47 31 36 42 0.79487 14 12 2 0.01294
+Subset, N, targets, NoML agreements, Hybrid agreements
+shared 27 19 24 24
+panel only 36 23 33 33
+no matched target in query 44 23 38 38
+original access filter (16 Dec) 63 42 57 57
+0 1 0 1 1
+1 36 31 33 33
+2 19 6 16 16
+3 7 5 7 7
+NoML errors ['00056562', '00042080', '00060084', '00068199', '00056608', '00043006']
+NoML vs Hybrid []
+AU method, N, correct, numeric TP, proposed, targets, F1, changed, wins, losses, p
+NoML 43 39 23 27 23 0.92 0 0 0 1
+Hybrid 43 38 23 28 23 0.90196 1 1 0 1
+V3 43 38 23 28 23 0.90196 1 1 0 1
+SVM 43 38 23 28 23 0.90196 3 2 1 1
+LR 43 37 22 27 23 0.88 4 3 1 0.625
+NoVeto 43 38 23 28 23 0.90196 1 1 0 1
+NoBoost 43 39 23 27 23 0.92 0 0 0 1
+NoGap 43 39 23 27 23 0.92 0 0 0 1
+Sole 43 38 21 24 23 0.89362 5 3 2 1
+Subset, N, targets, NoML agreements, Hybrid agreements
+shared 27 16 23 22
+panel only 16 7 16 16
+no matched target in query 43 23 39 38
+original access filter (16 Dec) 36 17 32 31
+0 4 0 4 4
+1 24 21 22 22
+2 13 1 11 10
+3 2 1 2 2
+NoML errors ['AU70', 'AU128', 'AU187', 'AU228']
+NoML vs Hybrid ['AU189']
+Conservative p and lower bound 0.11018311023500528 -0.08221112115413853
+151 candidate scores and both selection decisions checked for all 106 documents.
+17 Dec matched texts, archived readings, N, targets, NoML, Hybrid 38 19 34 33

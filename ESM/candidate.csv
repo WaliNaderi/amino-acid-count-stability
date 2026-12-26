@@ -1,0 +1,15 @@
+﻿site,method,TP,FP,FN,TN
+CA,RuleScore,41,15,1,38
+CA,HybridScore,41,10,1,43
+CA,Priority,41,17,1,36
+CA,SVM_margin,37,15,5,38
+CA,LR_margin,37,13,5,40
+CA,Sci,34,19,8,34
+CA,Qwen,42,51,0,2
+AU,RuleScore,23,8,0,25
+AU,HybridScore,23,6,0,27
+AU,Priority,23,9,0,24
+AU,SVM_margin,23,10,0,23
+AU,LR_margin,22,9,1,24
+AU,Sci,17,10,6,23
+AU,Qwen,23,32,0,1

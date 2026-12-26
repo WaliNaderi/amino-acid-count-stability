@@ -1,0 +1,30 @@
+Blind second reading of drug labels - run info
+================================================
+
+Task: For every row in documents.csv, decide the stated amino acid count (if any) of the active product.
+
+Tooling:
+- PDF text extraction: pdftotext (xpdf) version 4.06, with -layout.
+- Remote document retrieval (AU rows with empty Local_file): in-app browser (Chromium) fetch + save; direct shell download (curl) was blocked for medsinfo.com.au / apps.medicines.org.au / tga.gov.au hosts, so those were retrieved through the browser.
+- Analysis: manual reading of the full extracted text of each PDF (searching "amino", "residue", "chain" and checking pages where text looked broken). No pattern-matching answer script was used; scripts only converted files and located passages.
+
+Model: nemotron-3.5-super-vl-free (provider: opencode)
+Date: 2026-12-25
+
+Documents processed: 106
+Decision classes:
+  NUMBER   : 58
+  ABSTAIN  : 42
+  UNRESOLVED: 6
+  Total    : 106
+
+UNRESOLVED documents (could not be downloaded/opened from the Source_URL):
+  AU19  velaglucerase   medsinfo.com.au 403 Forbidden
+  AU25  palifermin      apps.medicines.org.au connection refused
+  AU37  nirsevimab      medsinfo.com.au 403 Forbidden
+  AU38  trastuzumab     medsinfo.com.au 403 Forbidden
+  AU41  laronidase      medsinfo.com.au 403 Forbidden
+  AU48  adalimumab      medsinfo.com.au 403 Forbidden
+
+Per-document results are in output/readings.csv (columns: ID, Decision, Integer, Page, Quoted_passage, Molecule, Unit_type, Reason, Edition_date).
+Blindness rules were followed: only the per-row folder/Source_URL was used; no outside knowledge of protein sequences; no other products or editions substituted; unlike chain lengths were never added; approximate lengths, residue positions, substitutions and different molecules did not support an answer.

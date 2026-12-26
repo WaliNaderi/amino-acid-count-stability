@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Decision Stability in Amino Acid Count Extraction from Regulatory Drug Labels"
+authors:
+  - family-names: "Naderi"
+    given-names: "Sayed Wali"
+repository: "https://github.com/WaliNaderi/amino-acid-count-stability"

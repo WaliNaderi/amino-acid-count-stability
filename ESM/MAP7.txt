@@ -1,0 +1,36 @@
+Decision Stability in Amino Acid Count Extraction from Regulatory Drug Labels
+Version 7 | File map | 19 December 2026
+
+Main tables
+1  Related work: references.csv and the article bibliography.
+2  Selection and retrieval: historical/CA_Verification.csv, AU_Verification.csv, audit22.csv and conversion/manifest.csv. See also historical/sources.md.
+3  Current convention: units7.csv (selected provisional examples only), review_template.csv (blank), review_protocol.txt.
+4  Priorities: historical/v3.py and hybrid.py.
+5–6  Agreement, intervals and numeric metrics: joined.csv -> analysis.py -> metrics.csv.
+7  Multiplicity and sole-candidate control: historical/decisions.csv, verify.py, expected.txt.
+8  Competing values: multi.csv. Candidate acceptance before selection: candidate.csv and scores.csv.
+9  Win/loss tests: historical/verify.py, multiplicity.csv, paired_score.csv. The Holm family contains ten comparisons.
+10  Ablations: historical/decisions.csv (NoVeto, NoBoost, NoGap) and expected.txt.
+11  Gap and multiplier: conversion/check.py and expected.txt. The earlier exploration also used historical/grid.csv.
+12  PDF mode: conversion/extraction.csv and check.py.
+13  Disagreement sources: historical/decisions.csv and versions.csv.
+14  Five historical timings: historical/cost.csv, timings.csv and repeat_timings.csv.
+15  Overlap subsets: historical/benchset.csv, source_sensitivity.csv and expected.txt.
+A1  Branch order and counts: historical/hybrid.py and branches.csv.
+A2  Alternative readings: historical/conventions.csv. The original targets were preserved.
+A3  Replay limits: README.txt and environment.txt. The appendix power and intake records are in historical/power.csv, power.py, audit22.csv and verify_intake.py.
+
+Figures
+1 architecture.py -> architecture.png.
+2 Counts by K in joined.csv, with Site as stratum.
+3, 4, 5 analysis.py -> interval.png, matrix.png and risk.png. Underlying pairs.csv and risk.csv.
+6, 7 conversion/figures.py -> Figure2.png and Figure1.png respectively.
+
+New diagnostics (run python audit7.py)
+endpoints7.csv: country-specific output changes and exact binomial limits as fractions. Pool numerators and denominators only for the descriptive consensus summary.
+window7.csv: 25 masked window configurations x 106 decisions. The new limits apply only at the rule step. Regeneration needs private masked contexts and windows7.py.
+control7.py and control7.jsonl: 223 new letter-choice calls. The stored forward order in direct6.json contributes the other 41. control_outcomes7.csv holds 164 decisions. Wording index 0 is the earlier joint instruction. A blank is an abstention. Invalid counts malformed calls. Calls are not independent samples.
+mean7.py and mean7.json: frozen encoder, non-special token mean. large7.py and large7.jsonl: additional binary probe. probes7.csv reconstructs the document outputs. Original seven-method figures and tables exclude these variants.
+historical/AU252_expanded.csv and expandedq.json plus expandedsci.json: restored-input results. Compare with AU252 in joined.csv. Neither intervention changes historical references.
+Private inputs and original inference scripts are retained only in the author archive. All source versions and earlier naming conventions in historical/ are historical records. This supplement contains no independent adjudication or independent test outcomes.
+availability7.csv records a separate later connectivity check against candidate URLs for 42 missing PDFs. CurlStatus is the client exit code. HTTP 000 denotes no returned HTTP status. Failure is specific to this client and run. No current response alone authenticates an archived edition. availability7.py is optional and should be run only in a scratch copy.

@@ -1,0 +1,52 @@
+CA 63 95 Counter({1: 36, 2: 19, 3: 7, 0: 1})
+Counter({'prior': 38, 'length': 29, 'part': 21, 'modifier': 3, 'chain/change': 2, 'fragment': 1, 'mature': 1})
+NoML 46 Counter()
+Hybrid 46 Counter()
+NoVeto 47 Counter({'add': 1})
+NoBoost 46 Counter()
+NoGap 46 Counter()
+Sole 36 Counter({'drop': 12, 'add': 2})
+0 46 0
+0.25 46 0
+0.5 46 0
+0.75 46 0
+1 46 0
+1.5 45 1
+2 46 2
+3 43 7
+4 43 7
+gap 0 46 48
+gap 0.1 46 47
+gap 0.18 46 46
+gap 0.3 46 46
+gap 0.5 46 46
+gap 1 45 45
+AU 43 56 Counter({1: 24, 2: 13, 0: 4, 3: 2})
+Counter({'length': 19, 'prior': 18, 'part': 12, 'chain/change': 6, 'mature': 1})
+NoML 27 Counter()
+Hybrid 28 Counter({'add': 1})
+NoVeto 28 Counter({'add': 1})
+NoBoost 27 Counter()
+NoGap 27 Counter()
+Sole 24 Counter({'drop': 4, 'add': 1})
+0 27 0
+0.25 27 0
+0.5 28 1
+0.75 28 1
+1 28 1
+1.5 27 2
+2 27 2
+3 27 2
+4 27 2
+gap 0 27 28
+gap 0.1 27 28
+gap 0.18 27 28
+gap 0.3 27 28
+gap 0.5 27 27
+gap 1 27 27
+layout 63 95 0 0 0 46
+default 0 96 1 2 2 48
+00042618  -> 71 [('111', -5), ('121', -5), ('71', 0.4), ('92', -5)]
+00012382  -> 21 [('21', 0.85), ('30', -5)]
+raw 0 93 2 2 1 45
+00066445 132 ->  []

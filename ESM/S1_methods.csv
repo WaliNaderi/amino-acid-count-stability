@@ -1,0 +1,8 @@
+Method,Inputs,Training,Document decision
+NoML,Ordered context rules and priority,None,Positive top score and gap > 0.18 if competing
+Hybrid,Rule score + 0.5 tanh(LR) + 0.5 tanh(2 SVM),Sparse linear classifiers,Same gate as NoML after six-decimal rounding
+V3,Occurrence priorities,None,Unique positive maximum priority
+SVM,Character and word TF-IDF,Balanced LinearSVC,Unique positive maximum margin
+LR,Character and word TF-IDF,Balanced logistic regression,Unique positive maximum margin
+SciBERT,Masked contexts and frozen embeddings,Balanced logistic head,Unique positive maximum margin
+Qwen,Masked passages individually,Zero shot,Exactly one YES with no invalid replies

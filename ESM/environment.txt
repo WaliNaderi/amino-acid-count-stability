@@ -1,0 +1,13 @@
+Summary regeneration
+Python 3.12.16
+scipy==1.17.0
+matplotlib==3.10.8
+
+Exploratory inference
+torch 2.7.1 CPU
+transformers 4.53.3
+scikit-learn 1.8.0
+allenai/scibert_scivocab_uncased 24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1
+Qwen/Qwen2.5-0.5B-Instruct 7ae557604adf67be50417f59c2c2f167def9a775
+Qwen/Qwen2.5-1.5B-Instruct 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+Large checkpoint: PyTorch CPU bfloat16, batches of six, left padding, greedy generation, six new tokens. The smaller model used single inputs and float32. Revision digests and inference scripts in the author archive.
