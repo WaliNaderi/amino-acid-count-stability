@@ -8,4 +8,6 @@ human_audit_sheet.csv
 audit_summary.txt
 *.xlsx
 *.zip
+missing_au_links.xlsx
+missing_au_links.html
 
