@@ -6,4 +6,5 @@ data/raw_pdfs/
 download_log.csv
 human_audit_sheet.csv
 audit_summary.txt
+*.xlsx
 
