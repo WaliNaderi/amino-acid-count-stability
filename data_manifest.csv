@@ -63,13 +63,13 @@
 00086596,eptinezumab,CA,https://pdf.hres.ca/dpd_pm/00086596.PDF,00086596.pdf,ABSTAIN,
 00086616,ganirelix acetate,CA,https://pdf.hres.ca/dpd_pm/00086616.PDF,00086616.pdf,NUMBER,
 AU100,lecanemab (Leqembi),AU,https://www.tga.gov.au/sites/default/files/2025-09/auspar-leqembi-pi-250924.pdf,AU100.pdf,ABSTAIN,
-AU101,secukinumab,AU,https://www.tga.gov.au/sites/default/files/auspar-secukinumab-210127-pi.pdf,AU101.pdf,ABSTAIN,
+AU101,secukinumab,AU,https://www.tga.gov.au/sites/default/files/auspar-secukinuma-161025-pi.pdf,AU101.pdf,ABSTAIN,
 AU102,ixekizumab (Taltz),AU,https://www.tga.gov.au/sites/default/files/auspar-ixekizumab-170508-pi.pdf,AU102.pdf,ABSTAIN,
 AU104,tildrakizumab (Ilumya),AU,https://www.tga.gov.au/sites/default/files/auspar-tildrkizumab-190924-pi.pdf,AU104.pdf,ABSTAIN,
 AU105,ravulizumab (Ultomiris),AU,https://www.tga.gov.au/sites/default/files/2024-07/auspar-ultomiris-240708-pi.pdf,AU105.pdf,ABSTAIN,
 AU119,rituximab (Riximyo),AU,https://www.tga.gov.au/sites/default/files/auspar-rituximab-180823-pi.pdf,AU119.pdf,ABSTAIN,
-AU128,amino acids admixture (Olimel/PeriOLIMEL),AU,https://www.tga.gov.au/sites/default/files/auspar-amino-acids-131002.pdf,AU128.pdf,ABSTAIN,
-AU133,tocilizumab (Avtozma),AU,https://www.tga.gov.au/sites/default/files/auspar-tocilizumab-180613-pi.pdf,AU133.pdf,ABSTAIN,
+AU128,amino acids admixture (Olimel/PeriOLIMEL),AU,https://www.tga.gov.au/sites/default/files/auspar-amino-acids-131002-pi.pdf,AU128.pdf,ABSTAIN,
+AU133,tocilizumab (Avtozma),AU,https://www.tga.gov.au/sites/default/files/2025-08/auspar-avtozma-250819-pi.pdf,AU133.pdf,ABSTAIN,
 AU173,eculizumab,AU,https://www.tga.gov.au/sites/default/files/auspar-eculizumab-201124-pi.pdf,AU173.pdf,ABSTAIN,
 AU174,anakinra (KINERET),AU,https://www.tga.gov.au/sites/default/files/auspar-anakinra-151030-pi.pdf,AU174.pdf,NUMBER,
 AU178,dulaglutide (Trulicity),AU,https://www.tga.gov.au/sites/default/files/auspar-dulaglutide-rch-150727-pi.pdf,AU178.pdf,ABSTAIN,
@@ -77,31 +77,31 @@ AU179,teduglutide (Revestive),AU,https://www.tga.gov.au/sites/default/files/ausp
 AU183,lixisenatide (Lyxumia),AU,https://www.tga.gov.au/sites/default/files/auspar-lixisenatide-130820-pi.pdf,AU183.pdf,NUMBER,
 AU185,abaloparatide (Eladynos),AU,https://www.tga.gov.au/sites/default/files/2025-04/auspar-eladynos-250218-pi.pdf,AU185.pdf,ABSTAIN,
 AU187,collagenase clostridium histolyticum (XIAFLEX),AU,https://www.tga.gov.au/sites/default/files/auspar-collagenase-clostridium-histolyticum-131118-pi.pdf,AU187.pdf,ABSTAIN,
-AU189,follitropin alfa (Afolia),AU,https://www.tga.gov.au/sites/default/files/auspar-follitropin-alfa-210503-pi.pdf,AU189.pdf,ABSTAIN,
-AU19,velaglucerase (Vpriv),AU,https://www.tga.gov.au/sites/default/files/auspar-velaglucerase-alfa-ghu-120507-pi.pdf,AU19.pdf,UNRESOLVED,YES
-AU190,exenatide (Byetta),AU,https://www.tga.gov.au/sites/default/files/auspar-exenatide-130205-1.pdf,AU190.pdf,NUMBER,
+AU189,follitropin alfa (Afolia),AU,https://www.tga.gov.au/sites/default/files/auspar-follitropin-alfa-rch-160408-pi-01.pdf,AU189.pdf,ABSTAIN,
+AU19,velaglucerase (Vpriv),AU,https://apps.medicines.org.au/files/tkpvpriv.pdf,AU19.pdf,UNRESOLVED,YES
+AU190,exenatide (Byetta),AU,https://www.tga.gov.au/sites/default/files/auspar-exenatide-130603-pi.pdf,AU190.pdf,NUMBER,
 AU194,spesolimab (SPEVIGO),AU,https://www.tga.gov.au/sites/default/files/2024-07/auspar-spevigo-240703-pi.pdf,AU194.pdf,ABSTAIN,
 AU195,bulevirtide acetate (Hepcludex),AU,https://www.tga.gov.au/sites/default/files/2026-03/auspar-hepcludex-260224-pi.pdf,AU195.pdf,ABSTAIN,
-AU200,tirzepatide (Mounjaro),AU,https://www.tga.gov.au/sites/default/files/2024-09/auspar-mounjaro-240920-pi.pdf,AU200.pdf,ABSTAIN,
+AU200,tirzepatide (Mounjaro),AU,https://www.tga.gov.au/sites/default/files/2023-11/auspar-mounjaro-231113-pi.pdf,AU200.pdf,ABSTAIN,
 AU202,pegfilgrastim (Fulphila),AU,https://www.tga.gov.au/sites/default/files/auspar-pegfilgrastim-190328-pi.pdf,AU202.pdf,NUMBER,
 AU209,interferon beta-1a (Rebif),AU,https://www.tga.gov.au/sites/default/files/auspar-interferon-beta-1a-131010-pi.pdf,AU209.pdf,NUMBER,
 AU213,nirmatrelvir (Paxlovid),AU,https://www.tga.gov.au/sites/default/files/2024-12/auspar-paxlovid-pi-241105.pdf,AU213.pdf,ABSTAIN,
-AU217,terlipressin (Lucassin),AU,https://www.tga.gov.au/sites/default/files/auspar-terlipressin-130827.pdf,AU217.pdf,NUMBER,
+AU217,terlipressin (Lucassin),AU,https://www.tga.gov.au/sites/default/files/auspar-terlipressin-130827-pi.pdf,AU217.pdf,NUMBER,
 AU225,elosulfase alfa (Vimizim),AU,https://www.tga.gov.au/sites/default/files/auspar-elosulfase-alfa-rch-150408-pi.pdf,AU225.pdf,NUMBER,
 AU228,ranibizumab (Byooviz),AU,https://www.tga.gov.au/sites/default/files/2023-05/auspar-byooviz-230426-pi.pdf,AU228.pdf,ABSTAIN,
 AU25,palifermin (Kepivance),AU,https://apps.medicines.org.au/files/anpkepii.pdf,AU25.pdf,UNRESOLVED,YES
 AU252,andexanet alfa (Andexxa),AU,https://www.tga.gov.au/sites/default/files/2023-12/auspar-andexxa-231204-pi.pdf,AU252.pdf,ABSTAIN,
-AU27,moroctocog alfa (XYNTHA),AU,,AU27.pdf,NUMBER,
-AU37,nirsevimab (Beyfortus),AU,https://www.tga.gov.au/sites/default/files/2024-04/auspar-beyfortus-240412-pi.pdf,AU37.pdf,UNRESOLVED,YES
-AU38,trastuzumab (Herceptin SC),AU,https://www.tga.gov.au/sites/default/files/auspar-trastuzumab-150803-pi.pdf,AU38.pdf,UNRESOLVED,YES
-AU41,laronidase (Aldurazyme),AU,https://medsinfo.com.au/api/documents/Aldurazyme_PI?format=pdf,AU41.pdf,UNRESOLVED,YES
-AU48,adalimumab (Abrilada),AU,https://www.tga.gov.au/sites/default/files/auspar-adalimumab-180625-pi.pdf,AU48.pdf,UNRESOLVED,YES
-AU60,lonapegsomatropin,AU,https://www.tga.gov.au/sites/default/files/auspar-ngenla-230113-pi.pdf,AU60.pdf,NUMBER,
-AU62,mecasermin (rhIGF-1),AU,https://www.tga.gov.au/sites/default/files/auspar-mecasermin-200305.pdf,AU62.pdf,NUMBER,
-AU69,vosoritide,AU,https://www.tga.gov.au/sites/default/files/auspar-voxzogo-230127-pi.pdf,AU69.pdf,NUMBER,
+AU27,moroctocog alfa (XYNTHA),AU,https://apps.medicines.org.au/files/pfpxyntv.pdf,AU27.pdf,NUMBER,
+AU37,nirsevimab (Beyfortus),AU,https://apps.medicines.org.au/files/swpbeyfo.pdf,AU37.pdf,UNRESOLVED,YES
+AU38,trastuzumab (Herceptin SC),AU,https://apps.medicines.org.au/files/rophersc.pdf,AU38.pdf,UNRESOLVED,YES
+AU41,laronidase (Aldurazyme),AU,https://apps.medicines.org.au/files/swpaldur.pdf,AU41.pdf,UNRESOLVED,YES
+AU48,adalimumab (Abrilada),AU,https://apps.medicines.org.au/files/pfpabrii.pdf,AU48.pdf,UNRESOLVED,YES
+AU60,lonapegsomatropin,AU,https://www.tga.gov.au/sites/default/files/2025-08/auspar-skytrofa-250821-pi_0.pdf,AU60.pdf,NUMBER,
+AU62,mecasermin (rhIGF-1),AU,https://www.tga.gov.au/sites/default/files/auspar-mecasermin-200305-pi.pdf,AU62.pdf,NUMBER,
+AU69,vosoritide,AU,https://www.tga.gov.au/sites/default/files/2023-02/auspar-voxzogo-230127-pi.pdf,AU69.pdf,NUMBER,
 AU70,palopegteriparatide (Yorvipath),AU,https://www.tga.gov.au/sites/default/files/2025-08/auspar-yorvipath-250801-pi.pdf,AU70.pdf,ABSTAIN,
 AU78,eftrenonacog alfa (FIX-Fc fusion),AU,https://www.tga.gov.au/sites/default/files/auspar-eftrenonacog-alfa-141103-pi.pdf,AU78.pdf,NUMBER,
-AU80,etanercept,AU,https://www.tga.gov.au/sites/default/files/auspar-etanercept-rch-pi.pdf,AU80.pdf,NUMBER,
-AU83,tarlatamab,AU,https://www.tga.gov.au/sites/default/files/auspar-imdelltra-120326-pi.pdf,AU83.pdf,NUMBER,
-AU85,aflibercept (Opuviz),AU,https://www.tga.gov.au/sites/default/files/auspar-aflibercept-120730.pdf,AU85.pdf,ABSTAIN,
+AU80,etanercept,AU,https://www.tga.gov.au/sites/default/files/auspar-etanercept-180907-pi.pdf,AU80.pdf,NUMBER,
+AU83,tarlatamab,AU,https://www.tga.gov.au/sites/default/files/2026-03/auspar-imdelltra-120326-pi.pdf,AU83.pdf,NUMBER,
+AU85,aflibercept (Opuviz),AU,https://www.tga.gov.au/sites/default/files/2025-12/auspar-opuviz-251212-pi.pdf,AU85.pdf,ABSTAIN,
 AU95,C1 esterase inhibitor (Cinryze),AU,https://www.tga.gov.au/sites/default/files/auspar-c1-esterase-inhibitor-130729-pi.pdf,AU95.pdf,NUMBER,

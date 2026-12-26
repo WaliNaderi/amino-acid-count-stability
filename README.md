@@ -37,8 +37,9 @@ need the SciBERT/Qwen checkpoint-based checks:
 
 ### 2. Download label PDFs (optional, solves the source-replay limitation)
 The repository does not include third-party label PDFs. To replay the source
-documents locally, fill in the `source_url` column of `data_manifest.csv` with
-the public regulatory URLs for each drug, then run:
+documents locally, ensure the `source_url` column of `data_manifest.csv` contains
+the public regulatory URL for each drug (populated for all 106 records from the
+archived source list), then run:
 
     python download_labels.py
 
@@ -48,12 +49,16 @@ and retries with backoff.
 
 Download behavior by source:
 - Canadian labels (`pdf.hres.ca`): download cleanly and reliably.
-- Australian labels (`tga.gov.au`, `medsinfo.com.au`): may block or time out on
-  automated bulk requests. These are expected failures — six AU records
-  (AU19, AU25, AU37, AU38, AU41, AU48) were already recorded as UNRESOLVED in
-  the original reading because their source files were unavailable.
+- Australian labels (`tga.gov.au`, `medsinfo.com.au`, `apps.medicines.org.au`):
+  may block or time out on automated bulk requests. These are expected
+  failures — six AU records (AU19, AU25, AU37, AU38, AU41, AU48) were already
+  recorded as UNRESOLVED in the original reading because their source files
+  were unavailable.
 
-Currently 63 Canadian label PDFs are available locally in `data/raw_pdfs/`.
+Currently 64 label PDFs are available locally in `data/raw_pdfs/`: the 63
+Canadian labels plus `AU185.pdf` (abaloparatide / Eladynos), recovered from the
+archived project files. The remaining 42 Australian label PDFs can be opened in
+a browser with `open_missing_urls.bat`.
 
 ### 3. Run the full pipeline
 Run the end-to-end analysis from the repository root:
@@ -96,12 +101,13 @@ This writes `audit_summary.txt` with publication-ready metrics:
 Confidence intervals use the Wilson score method via `scipy.stats.proportion_confint`.
 
 ## Dataset status
-- `data_manifest.csv`: 106 drug records (63 CA, 43 AU). 105 rows have a public
-  `source_url`; only AU27 (moroctocog alfa / XYNTHA) lacks a source URL.
+- `data_manifest.csv`: 106 drug records (63 CA, 43 AU), all with a public
+  `source_url`. Australian URLs follow the archived `ESM/conversion/sources.csv`.
 - 6 AU records are UNRESOLVED (AU19, AU25, AU37, AU38, AU41, AU48): their
   source files returned 403 Forbidden or connection refused at download time.
-- PDFs are not stored in the repository (gitignored). Run `download_labels.py`
-  to fetch them locally into `data/raw_pdfs/`.
+- PDFs are not stored in the repository (gitignored). 64 label PDFs are present
+  locally in `data/raw_pdfs/` (63 CA + `AU185.pdf`); run `download_labels.py` to
+  fetch them, or `open_missing_urls.bat` for the 42 remaining AU URLs.
 
 ## Limits
 Reference readings are provisional, prepared with AI assistance, and have no independent human adjudication. Third-party label PDFs are not hosted in this repository due to copyright; they remain the property of their respective regulatory authorities. Users can reproduce the source dataset locally using `data_manifest.csv` and `download_labels.py`, then run the full analysis via `run_pipeline.py`.
