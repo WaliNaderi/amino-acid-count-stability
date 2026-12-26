@@ -1,0 +1,4 @@
+# ESM exploratory inference dependencies (optional; heavier installation)
+torch==2.7.1
+transformers==4.53.3
+scikit-learn==1.8.0

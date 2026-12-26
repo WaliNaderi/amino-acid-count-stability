@@ -1,0 +1,4 @@
+# Core dependencies for local reproducibility (lightweight, no ESM model weights)
+# Installed and verified on Python 3.15.3 (Windows)
+scipy==1.18.1
+matplotlib==3.11.2

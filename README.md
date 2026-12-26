@@ -8,6 +8,9 @@ Data and code for the article by Sayed Wali Naderi.
 - `second_reading/`: second (AI) reading of all 106 documents; see `second_reading/README.md`.
 - `verify_revision.py`: recomputes agreement, F1 and the paired comparisons.
 
+## Contributions
+Sayed Wali Naderi was responsible for conceiving the research, searching for documents, making the design decisions, writing the initial code, running some of the tests, analysis and related work. AI tools served as assistants: ChatGPT (searching, screening, provisional readings, code completion and debugging, analysis, drafting, translation and source checks), and DeepSeek and Nemotron (second reading).
+
 ## Licences
 - Code: MIT (see `LICENSE`).
 - Author's own data and annotations: CC BY 4.0 (see `LICENSE-DATA.md`). Quoted label passages, third-party documents and third-party models are excluded and keep their own terms.
@@ -18,13 +21,72 @@ Data and code for the article by Sayed Wali Naderi.
 - `second_reading/`: second (AI) reading of all 106 documents; see `second_reading/README.md`. Contains `readings.csv`, `run_info.txt`, `decision-rules.md` and `audit.md`. No PDFs, no full label texts, no compare file, no private data.
 - `verify_revision.py`: recomputes agreement, F1 and the paired comparisons.
 
-## Run
-Python 3.12 with SciPy:
+## Run (Windows)
+
+### 1. Install dependencies
+Create and activate a local virtual environment, then install the core packages:
+
+    python -m venv .venv
+    .venv\Scripts\activate
+    pip install -r requirements.txt
+
+Optional: install the heavier ESM exploratory-inference dependencies only if you
+need the SciBERT/Qwen checkpoint-based checks:
+
+    pip install -r requirements-esm.txt
+
+### 2. Download label PDFs (optional, solves the source-replay limitation)
+The repository does not include third-party label PDFs. To replay the source
+documents locally, fill in the `source_url` column of `data_manifest.csv` with
+the public regulatory URLs for each drug, then run:
+
+    python download_labels.py
+
+PDFs are saved to `data/raw_pdfs/` (gitignored). Failed downloads are logged to
+`download_log.csv`. The downloader sends a standard browser User-Agent header
+and retries with backoff.
+
+Download behavior by source:
+- Canadian labels (`pdf.hres.ca`): download cleanly and reliably.
+- Australian labels (`tga.gov.au`, `medsinfo.com.au`): may block or time out on
+  automated bulk requests. These are expected failures — six AU records
+  (AU19, AU25, AU37, AU38, AU41, AU48) were already recorded as UNRESOLVED in
+  the original reading because their source files were unavailable.
+
+Currently 63 Canadian label PDFs are available locally in `data/raw_pdfs/`.
+
+### 3. Run the full pipeline
+Run the end-to-end analysis from the repository root:
+
+    python run_pipeline.py
+
+This executes `verify_revision.py` (agreement and paired comparisons) and
+`ESM/analysis.py` (per-method metrics and figures), then writes `Contrasts.csv`
+and the PNG figures under `ESM/`.
+
+Equivalent single step:
 
     python verify_revision.py
 
+### 4. Create a human-audit sample (optional)
+Generate a stratified sample of readings for independent human verification:
+
+    python audit_sample.py [--seed 42] [--size 25]
+
+This writes `human_audit_sheet.csv` with columns for the AI reading and blank
+columns for the human-verified reading, correctness flag, and notes. Fill in
+the blank columns manually to document independent human adjudication.
+
+## Dataset status
+- `data_manifest.csv`: 106 drug records (63 CA, 43 AU). 105 rows have a public
+  `source_url`; only AU27 (moroctocog alfa / XYNTHA) lacks a source URL.
+- 6 AU records are UNRESOLVED (AU19, AU25, AU37, AU38, AU41, AU48): their
+  source files returned 403 Forbidden or connection refused at download time.
+- PDFs are not stored in the repository (gitignored). Run `download_labels.py`
+  to fetch them locally into `data/raw_pdfs/`.
+
 ## Limits
-Reference readings are provisional, prepared with AI assistance, and have no independent human adjudication. The repository does not include third-party label PDFs, training texts or model weights, so it does not support retraining or full source replay.
+Reference readings are provisional, prepared with AI assistance, and have no independent human adjudication. Third-party label PDFs are not hosted in this repository due to copyright; they remain the property of their respective regulatory authorities. Users can reproduce the source dataset locally using `data_manifest.csv` and `download_labels.py`, then run the full analysis via `run_pipeline.py`.
 
 ## Use
 Third-party documents and models keep their own terms. Not for clinical use.
